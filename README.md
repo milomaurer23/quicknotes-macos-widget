@@ -27,4 +27,6 @@ Perfect companion to **Timekeeper**:
 
 ## Data
 
-Notes are stored with SwiftData's default configuration in `~/Library/Application Support/default.store` (plus `default.store-shm` / `default.store-wal`). The app isn't sandboxed, so this is the shared Application Support folder, not an app-specific one.
+Notes are stored with SwiftData in `~/Library/Application Support/com.vibecodingprojects.quicknotes/QuickNotes.store` (plus `-shm` / `-wal` files next to it).
+
+Earlier versions used SwiftData's default `~/Library/Application Support/default.store`, a generic file other apps can share. On first launch the app copies any notes from there into its own store. The old file is left untouched; once your notes show up, you can delete `default.store` and its `-shm` / `-wal` files if no other app uses them.
